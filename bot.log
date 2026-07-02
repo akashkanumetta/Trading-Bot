@@ -1,0 +1,12 @@
+2026-07-02 15:13:25,802 - INFO - Order Request | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Quantity=0.002, Price=None
+2026-07-02 15:13:27,173 - ERROR - Binance API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-07-02 15:14:18,157 - INFO - Order Request | Symbol=BTCUSDT, Side=BUY, Type=LIMIT, Quantity=0.002, Price=66000.0
+2026-07-02 15:14:19,673 - ERROR - Binance API Error: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-07-02 15:17:03,197 - INFO - Order Request | Symbol=BTCUSDT, Side=BUY, Type=MARKET, Quantity=0.002, Price=None
+2026-07-02 15:17:04,539 - INFO - Order Response | {'orderId': 18454583514, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ68947f3a65189a698f5bca', 'price': '0.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782985624429}
+2026-07-02 15:17:04,539 - INFO - Order placed successfully.
+2026-07-02 15:17:11,271 - INFO - Order Request | Symbol=BTCUSDT, Side=BUY, Type=LIMIT, Quantity=0.002, Price=66000.0
+2026-07-02 15:17:13,015 - ERROR - Binance API Error: APIError(code=-4016): Limit price can't be higher than 64031.17.
+2026-07-02 15:18:42,091 - INFO - Order Request | Symbol=BTCUSDT, Side=BUY, Type=LIMIT, Quantity=0.002, Price=55000.0
+2026-07-02 15:18:43,444 - INFO - Order Response | {'orderId': 18454863687, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ87a3345ca63f0f4fbf0482', 'price': '55000.00', 'origQty': '0.0020', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1782985723390}
+2026-07-02 15:18:43,444 - INFO - Order placed successfully.
